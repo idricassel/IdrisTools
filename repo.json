@@ -1,0 +1,20 @@
+[
+  {
+    "Author": "Personal tools",
+    "Name": "Idri's Tools",
+    "InternalName": "IdrisTools",
+    "AssemblyVersion": "0.185.56.0",
+    "Punchline": "Map, quest tracker, emotes and virtual positioning.",
+    "Description": "Map and HUD customization, quest tracking, emotes, virtual positioning, and integrations with other Dalamud plugins.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "animation",
+      "emote",
+      "penumbra"
+    ],
+    "RepoUrl": "https://github.com/idricassel/IdrisTools",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip"
+  }
+]
