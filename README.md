@@ -12,4 +12,4 @@ If you already use a local development copy, disable that copy before installing
 
 ## Build
 
-Extract source-0.185.62.zip. With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract source-0.185.64.zip. With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
