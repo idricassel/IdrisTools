@@ -1,11 +1,11 @@
 [
   {
-    "Author": "Personal tools",
+    "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.226.0",
-    "Punchline": "Map, quest tracker, emotes and virtual positioning.",
-    "Description": "Map and HUD customization, quest tracking, emotes, virtual positioning, and integrations with other Dalamud plugins.",
+    "AssemblyVersion": "0.185.229.0",
+    "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
+    "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -16,6 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Character Customization brings Glamourer and Customize+ together. Search installed plugins and commands, edit arguments and run commands. Camera & Heels adds fine controls. Removed the Moodles panel. Includes compact grouped windows, Live Video sizing, Slappy alignment controls and playback handoff for future updates."
+    "Changelog": "Choose a sync partner in larger parties and match animations from installed megapacks. Updated plugin icon and description.",
+    "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
