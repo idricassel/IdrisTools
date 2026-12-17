@@ -3,7 +3,7 @@
     "Author": "Personal tools",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.221.0",
+    "AssemblyVersion": "0.185.226.0",
     "Punchline": "Map, quest tracker, emotes and virtual positioning.",
     "Description": "Map and HUD customization, quest tracking, emotes, virtual positioning, and integrations with other Dalamud plugins.",
     "ApplicableVersion": "any",
@@ -16,6 +16,6 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Grouped menus fit their contents. Drop a panel above or below two columns to span both. Detached panels can be resized. Includes improvements to party playback, Live Video, notifications and character preferences."
+    "Changelog": "Character Customization brings Glamourer and Customize+ together. Search installed plugins and commands, edit arguments and run commands. Camera & Heels adds fine controls. Removed the Moodles panel. Includes compact grouped windows, Live Video sizing, Slappy alignment controls and playback handoff for future updates."
   }
 ]
