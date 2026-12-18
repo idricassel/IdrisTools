@@ -26,6 +26,16 @@ Open Translator from the HUD menu. Type or paste text, choose a language, and se
 
 Live translation in this panel is separate from the chat settings and is off by default. When you enable it, Google receives the text in the input field after a 450 ms pause, including unfinished drafts. The translator uses Google's web endpoint, which may rate-limit requests.
 
+## XIV Mod Archive and Reddit
+
+Open either site from the HUD menu. The panels use separate WebView2 profiles on this computer. Drag a corner to resize a panel when it is open on its own. Double-click the corner to restore its default size.
+
+In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log In with Discord** to sign in within the panel.
+
+- Click **Download** on a mod you trust. Idri's Tools checks the package and queues it for import in Penumbra. If the panel cannot match a download to your click, it asks for confirmation.
+- For a ZIP containing several packages, choose the one to import. For files hosted elsewhere, download them in your browser and choose **Import file**. Supported formats are PMP, PCP, TTMP, TTMP2 and ZIP, up to 4 GiB.
+- Open **Penumbra** to check the import result and enable the mod in your chosen collection. Use **Downloads** to find the saved files.
+
 ## Build
 
-Extract [source-0.185.273.zip](source-0.185.273.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.288.zip](source-0.185.288.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
