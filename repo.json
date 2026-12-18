@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.257.0",
+    "AssemblyVersion": "0.185.260.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "New glass-style menus, window transitions and animated docking. Turn off Smooth transitions under Settings > Appearance to reduce motion. Browse venues, teleports and Lifestream address books. Quests shows your objectives and map locations. Share selected quests with your party and find players on the same step. Quest sharing is opt-in and requires a compatible plugin on both sides.",
+    "Changelog": "New Translator panel with language detection, swap and copy. Translate sends your text to Google. Optional live translation sends drafts after a 450 ms pause and is off by default. Launcher search now filters tools, commands and library results. Updated panel headers, keyboard shortcut labels and animated tabs.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
