@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.251.0",
+    "AssemblyVersion": "0.185.257.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Quick Sex now checks that both players are ready before starting. Loop tracking uses gradual timing corrections and reconnects without restarting the pose. Includes improved sit and doze transitions, resumable downloads and optional playlist preloading. Manual Resync requires version 0.185.251 or later on both sides.",
+    "Changelog": "New glass-style menus, window transitions and animated docking. Turn off Smooth transitions under Settings > Appearance to reduce motion. Browse venues, teleports and Lifestream address books. Quests shows your objectives and map locations. Share selected quests with your party and find players on the same step. Quest sharing is opt-in and requires a compatible plugin on both sides.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
