@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.299.0",
+    "AssemblyVersion": "0.185.301.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Quick Sex now selects numbered chair, ground and bed poses directly and checks the active animation during startup. After swapping poses, press Play. Update both clients to verify each player's pose number when using the same posture type. Resync remains off by default.",
+    "Changelog": "Quick Sex restores pose switching and playback timing from 0.185.289. Party sync corrects small timing differences automatically without restarting playback. Manual Resync is available during paired playback. Update both players for consistent behavior.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
