@@ -30,7 +30,11 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 ## Paired playback
 
-After swapping roles, press **Play** to apply the change. With both players on 0.185.292 or later, the plugin checks each player's numbered Ground Sit pose during startup. Resync is off by default. To enable it for the current session, open **Other Tools** and select **Allow resync this session**.
+Choose **Swap poses**, then press **Play**. Quick Sex requests the selected chair, ground or bed pose directly and checks the active animation during startup. If the old pose persists, it retries the direct request once.
+
+When both players use 0.185.299 or later and share the same posture type, each client checks the other player's pose number before confirming playback. Older versions can still connect, but may skip this check for chair and bed poses.
+
+Resync is off by default. To enable it for the current session, open **Other Tools** and select **Allow resync this session**.
 
 ## Quick Wheel
 
@@ -54,4 +58,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.298.zip](source-0.185.298.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.299.zip](source-0.185.299.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
