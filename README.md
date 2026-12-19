@@ -20,6 +20,16 @@ The chat overlay is enabled by default. To switch back, open **… → Tools →
 - Chat translation is off by default. Translating a message sends its text to Google. Enabling automatic translation for a channel or person sends matching new incoming messages to Google. Personal rules take priority over channel rules. Disable all rules under **… → Tools → Auto-translate**.
 - Choose **+ → Write in** to set a language for the conversation. **Preview with Google** sends the draft to Google for translation. Review it and select **Use in draft** to edit it before sending.
 
+### Tells
+
+Open **Tells** to find a conversation by name, world or message. Use the envelope to show unread conversations and the pencil to start a new one with `First Last@World`. Right-click a conversation to pin it, mark it as read or open a separate window. On narrow layouts, use the back arrow to return to the list.
+
+**Ctrl+R** replies to the latest incoming Tell. **Send a Tell** from the game menu opens the matching conversation when the recipient is available. If the game already has a message in progress or the recipient is unclear, the native editor stays available. Drafts are separate for each recipient and kept in memory during the session.
+
+## Paired playback
+
+After swapping roles, press **Play** to apply the change. With both players on 0.185.292 or later, the plugin checks each player's numbered Ground Sit pose during startup. Resync is off by default. To enable it for the current session, open **Other Tools** and select **Allow resync this session**.
+
 ## Translator
 
 Open Translator from the HUD menu. Type or paste text, choose a language, and select Translate to send the text to Google. The default destination is Spanish. You can swap languages and copy the result.
@@ -38,4 +48,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.288.zip](source-0.185.288.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.292.zip](source-0.185.292.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.

@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.288.0",
+    "AssemblyVersion": "0.185.292.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Browse XIV Mod Archive and Reddit in resizable panels. Sign in to XIV Mod Archive with Discord and click Download to queue supported mods in Penumbra. Choose a package from ZIP files with multiple variants. This update also adds a compact Live Pose panel, chat sounds and inline item links.",
+    "Changelog": "Search Tell conversations, pin contacts, filter unread messages and keep separate drafts for each person. Send a Tell now opens the matching conversation when the game provides a valid recipient. Web links are clickable inline. Ground Sit switches request the selected pose directly and check both players on updated clients. Resync is off by default. BoneFactor uses saved choices before suggesting a match.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
