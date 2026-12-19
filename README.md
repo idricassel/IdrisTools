@@ -30,9 +30,15 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 ## Paired playback
 
-Choose **Swap poses**, then press **Play** to switch roles. Version 0.185.301 restores the pose switching and playback timing used in 0.185.289. For consistent behavior, update both players to the same version.
+Update both players to the same version. Choose **Swap poses**, then press **Play** to switch roles.
 
-With **Party sync** enabled, the following client automatically corrects small timing differences without restarting the animation. If the loops are still out of step, choose **Resync** during paired playback to request a manual realignment.
+With **Party sync** enabled, the following client automatically corrects small timing differences. **Resync** requests a timing adjustment without restarting the loops. If you see the wrong pose and **Refresh** appears, use it to reload your partner on your screen. **Force restart both** in **Playback tools** requires confirmation and restarts both loops from the beginning.
+
+### Dance A/B (experimental)
+
+In **Quick Sex → Other Tools → Playback tools**, turn on **Dance A/B** to alternate between Step Dance and Harvest Dance when switching compatible animations. The option is off by default. Both players need to enable it and unlock both dances. Unsupported animations use their original emotes.
+
+During playback, the plugin uses a temporary Penumbra mod. When you press **Stop** while your base dance is active, your character briefly shrugs without a chat message. This gives the game a chance to end the dance for other players before the plugin removes the replacement. If the plugin cannot confirm the exit, try a short emote.
 
 ## Quick Wheel
 
@@ -56,4 +62,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.301.zip](source-0.185.301.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.306.zip](source-0.185.306.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.

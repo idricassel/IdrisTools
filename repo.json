@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.301.0",
+    "AssemblyVersion": "0.185.306.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Quick Sex restores pose switching and playback timing from 0.185.289. Party sync corrects small timing differences automatically without restarting playback. Manual Resync is available during paired playback. Update both players for consistent behavior.",
+    "Changelog": "Quick Sex checks which pose each player sees. Use Refresh for an incorrect partner view or Resync for a timing adjustment. Experimental Dance A/B is available in Other Tools → Playback tools. Both players must enable it and unlock Step Dance and Harvest Dance. Stop uses a brief, silent shrug to help end the base dance for observers before removing the temporary mod. Update both players.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
