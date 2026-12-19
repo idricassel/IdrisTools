@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.292.0",
+    "AssemblyVersion": "0.185.298.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Search Tell conversations, pin contacts, filter unread messages and keep separate drafts for each person. Send a Tell now opens the matching conversation when the game provides a valid recipient. Web links are clickable inline. Ground Sit switches request the selected pose directly and check both players on updated clients. Resync is off by default. BoneFactor uses saved choices before suggesting a match.",
+    "Changelog": "Compact chat now shows up to five lines on a transparent background with soft shadows after three seconds of inactivity. Hover to expand or press Enter to type at the current size. Chat follows new messages after switching windows or hiding the HUD. The redesigned Quick Wheel shows speed and action names. Only left-clicking an icon runs an action. Releasing the shortcut closes the wheel.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]

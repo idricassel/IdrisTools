@@ -14,6 +14,8 @@ If you already use a local development copy, disable that copy before installing
 
 The chat overlay is enabled by default. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat** in settings.
 
+- Under **… → Display**, enable **Shrink after 3s · 5 lines** to show the latest lines over the game with a soft shadow. Move the pointer over the chat to expand it. Press **Enter** to type within the compact view.
+- The chat follows new messages when you return to the game or show the HUD again. Scroll up to read older messages and use the down arrow to return to the latest one.
 - Use **… → Setup** to arrange tabs, choose sounds and enable local English autocorrect for common typos. Press **Ctrl+Z** immediately after a correction to undo it.
 - Type `/` to find commands or `@` to find nearby players and party members. Select with the arrow keys and press **Tab** to complete.
 - Right-click a message to quote it, translate it or pin a tell conversation. The overlay keeps up to 200 messages in memory and can restore them after a plugin reload. It clears the history on logout.
@@ -29,6 +31,10 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 ## Paired playback
 
 After swapping roles, press **Play** to apply the change. With both players on 0.185.292 or later, the plugin checks each player's numbered Ground Sit pose during startup. Resync is off by default. To enable it for the current session, open **Other Tools** and select **Allow resync this session**.
+
+## Quick Wheel
+
+With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to adjust speed.
 
 ## Translator
 
@@ -48,4 +54,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.292.zip](source-0.185.292.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.298.zip](source-0.185.298.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
