@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.306.0",
+    "AssemblyVersion": "0.185.325.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Quick Sex checks which pose each player sees. Use Refresh for an incorrect partner view or Resync for a timing adjustment. Experimental Dance A/B is available in Other Tools → Playback tools. Both players must enable it and unlock Step Dance and Harvest Dance. Stop uses a brief, silent shrug to help end the base dance for observers before removing the temporary mod. Update both players.",
+    "Changelog": "New installations keep the original FFXIV interface. Updates preserve your choices. Use Enable all or Restore vanilla in Settings → Game HUD to switch chat, bars, quest tracker, minimap and game menus together. Customize individual HUD elements and idle fading, search game menus and save favorite commands. Click panel icons to minimize or restore them. Select chat text and press Ctrl+C to copy. Dance A/B is on by default for new installations.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]

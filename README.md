@@ -10,10 +10,24 @@ A Dalamud plugin for FFXIV. It adds a minimal HUD bar, a custom minimap, a quest
 
 If you already use a local development copy, disable that copy before installing from the repository. Open the menu from the HUD bar or with `/zetrom`. Optional integrations require their corresponding plugins.
 
+## Game HUD
+
+New installations keep the original FFXIV interface and add a compact plugin bar. Updates keep your saved choices.
+
+Open **Settings → Game HUD** to choose individual elements or switch the whole interface at once.
+
+- **Enable all** turns on the chat overlay, player and party frames, target and focus frames, experience and cast bars, action bars, quest tracker, full minimap and game menus.
+- **Restore vanilla** returns those elements to FFXIV and keeps the compact plugin bar available. Your favorites and fade timing are preserved.
+
+Use **Fade when idle** to set the delay and opacity. Move and resize the game elements through FFXIV's **HUD Layout**. The styled quest tracker keeps the original interactions for quest items, journal entries and map objectives.
+
+Under **Settings → HUD & menus → Game menus**, choose **Auto** for the seven menu groups, **Compact** for a single button or **Off** to hide them. Right-click a command to add it to Favorites. Click an open panel's icon on the bar to minimize or restore it, or right-click for quick actions.
+
 ## Chat
 
-The chat overlay is enabled by default. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat** in settings.
+Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
 
+- Drag across the message text to select it, then press **Ctrl+C** or right-click and choose **Copy selection**.
 - Under **… → Display**, enable **Shrink after 3s · 5 lines** to show the latest lines over the game with a soft shadow. Move the pointer over the chat to expand it. Press **Enter** to type within the compact view.
 - The chat follows new messages when you return to the game or show the HUD again. Scroll up to read older messages and use the down arrow to return to the latest one.
 - Use **… → Setup** to arrange tabs, choose sounds and enable local English autocorrect for common typos. Press **Ctrl+Z** immediately after a correction to undo it.
@@ -36,7 +50,7 @@ With **Party sync** enabled, the following client automatically corrects small t
 
 ### Dance A/B (experimental)
 
-In **Quick Sex → Other Tools → Playback tools**, turn on **Dance A/B** to alternate between Step Dance and Harvest Dance when switching compatible animations. The option is off by default. Both players need to enable it and unlock both dances. Unsupported animations use their original emotes.
+**Dance A/B** alternates between Step Dance and Harvest Dance when switching compatible animations. It is on by default for new installations. Both players need the option enabled in **Quick Sex → Other Tools → Playback tools** and both dances unlocked. Unsupported animations use their original emotes.
 
 During playback, the plugin uses a temporary Penumbra mod. When you press **Stop** while your base dance is active, your character briefly shrugs without a chat message. This gives the game a chance to end the dance for other players before the plugin removes the replacement. If the plugin cannot confirm the exit, try a short emote.
 
@@ -62,4 +76,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.306.zip](source-0.185.306.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15.
+Extract [source-0.185.325.zip](source-0.185.325.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
