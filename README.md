@@ -23,6 +23,14 @@ Use **Fade when idle** to set the delay and opacity. Move and resize the game el
 
 Under **Settings → HUD & menus → Game menus**, choose **Auto** for the seven menu groups, **Compact** for a single button or **Off** to hide them. Right-click a command to add it to Favorites. Click an open panel's icon on the bar to minimize or restore it, or right-click for quick actions.
 
+## Arranging windows
+
+Drag a panel title to rearrange it. Drop it in the center of another panel to swap positions. Hold **Shift** while dragging to move the entire group. Drop the group on the bar or use the return arrow to bring it back. You can move a single window by dragging its title directly.
+
+With three docked panels, one spans the top and two sit side by side below it. **Live Video** always takes the top row when docked. If you also open **Character Customization** and **Quick Sex**, they start on the left and right respectively. You can swap the lower panels until the group changes.
+
+Saved window tabs reopen as separate panels. Tabs within each menu still work as before.
+
 ## Chat
 
 Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
@@ -36,6 +44,12 @@ Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, o
 - Chat translation is off by default. Translating a message sends its text to Google. Enabling automatic translation for a channel or person sends matching new incoming messages to Google. Personal rules take priority over channel rules. Disable all rules under **… → Tools → Auto-translate**.
 - Choose **+ → Write in** to set a language for the conversation. **Preview with Google** sends the draft to Google for translation. Review it and select **Use in draft** to edit it before sending.
 
+### Plugin notices
+
+Search for `in:plugin` in **General** or **System** to find plugin notices and pair requests. Recognized requests from **Lightless Sync** and **PlayerSync** also appear in **Activity**. Click the notice to go to the message, then click the link if the plugin provided one. Opening a notice does not accept a request.
+
+To receive alerts about pending plugin updates, enable **Show notification about updates available in chat** under **/xlsettings → Auto-Updates** in Dalamud.
+
 ### Tells
 
 Open **Tells** to find a conversation by name, world or message. Use the envelope to show unread conversations and the pencil to start a new one with `First Last@World`. Right-click a conversation to pin it, mark it as read or open a separate window. On narrow layouts, use the back arrow to return to the list.
@@ -46,7 +60,9 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 Update both players to the same version. Choose **Swap poses**, then press **Play** to switch roles.
 
-With **Party sync** enabled, the following client automatically corrects small timing differences. **Resync** requests a timing adjustment without restarting the loops. If you see the wrong pose and **Refresh** appears, use it to reload your partner on your screen. **Force restart both** in **Playback tools** requires confirmation and restarts both loops from the beginning.
+**Party sync** coordinates the start of playback. Use **Resync** to adjust the timing without restarting the loops. For ongoing timing corrections, the following player can enable **Quick Sex → Other Tools → Auto resync**. It is off by default. Switching animations with **Dance A/B** works with this setting off.
+
+If you see the wrong pose and **Refresh** appears, use it to reload your partner on your screen. To start both loops over, choose **Other Tools → Playback tools → Force restart both** and confirm within four seconds.
 
 ### Dance A/B (experimental)
 
@@ -76,4 +92,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.325.zip](source-0.185.325.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.329.zip](source-0.185.329.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
