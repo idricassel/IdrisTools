@@ -12,14 +12,17 @@ If you already use a local development copy, disable that copy before installing
 
 ## Game HUD
 
-New installations keep the original FFXIV interface and add a compact plugin bar. Updates keep your saved choices.
+New installations keep the original FFXIV interface and add a compact plugin bar. Updates keep your saved choices. Game UI replacements stay off when a setting is missing from an older profile.
 
 Open **Settings → Game HUD** to choose individual elements or switch the whole interface at once.
 
-- **Enable all** turns on the chat overlay, player and party frames, target and focus frames, experience and cast bars, action bars, quest tracker, full minimap and game menus.
+- **Glass game HUD** applies the individual HUD elements you select below it. Turning it on with an empty selection leaves the game interface unchanged.
+- **Enable all** turns on the chat overlay, player and party frames, target and focus frames, experience and cast bars, action bars, Combat Dock, quest tracker, full minimap and game menus.
 - **Restore vanilla** returns those elements to FFXIV and keeps the compact plugin bar available. Your favorites and fade timing are preserved.
 
 Use **Fade when idle** to set the delay and opacity. Move and resize the game elements through FFXIV's **HUD Layout**. The styled quest tracker keeps the original interactions for quest items, journal entries and map objectives.
+
+**Combat Dock** groups player and target information above the action bars, with a thin experience bar underneath. It starts off even if you previously styled all those bars separately. To use it, turn on **Glass game HUD** and **Combat Dock**. Click the dots beside the bottom row to choose bars, adjust the size or recenter the dock. Drag the dots to move the group.
 
 Under **Settings → HUD & menus → Game menus**, choose **Auto** for the seven menu groups, **Compact** for a single button or **Off** to hide them. Right-click a command to add it to Favorites. Click an open panel's icon on the bar to minimize or restore it, or right-click for quick actions.
 
@@ -35,6 +38,7 @@ Saved window tabs reopen as separate panels. Tabs within each menu still work as
 
 Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
 
+- **Vanilla messages** uses FFXIV's font, channel colors and message formatting inside the custom chat. This option starts off and preserves your saved custom colors.
 - Drag across the message text to select it, then press **Ctrl+C** or right-click and choose **Copy selection**.
 - Under **… → Display**, enable **Shrink after 3s · 5 lines** to show the latest lines over the game with a soft shadow. Move the pointer over the chat to expand it. Press **Enter** to type within the compact view.
 - The chat follows new messages when you return to the game or show the HUD again. Scroll up to read older messages and use the down arrow to return to the latest one.
@@ -70,6 +74,14 @@ If you see the wrong pose and **Refresh** appears, use it to reload your partner
 
 During playback, the plugin uses a temporary Penumbra mod. When you press **Stop** while your base dance is active, your character briefly shrugs without a chat message. This gives the game a chance to end the dance for other players before the plugin removes the replacement. If the plugin cannot confirm the exit, try a short emote.
 
+### Alignment and Live Pose
+
+Open **Quick Sex → Alignment** to use the side panel. Start a looping animation near the surface and choose **Table**, **Wall**, **Pole** or **Low table**. Use **Low table** for beds, chairs and sofas. Surface alignment requires Animation Syncer Plus and, outside GPose, Simple Heels. Animation Syncer Plus may also open its own adjustment window.
+
+Use **Align Nudge** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. The manual controls are available independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
+
+During Quick Sex playback outside GPose, **Restore pose on switch or Stop** restores your character's previous Live Pose body and face adjustments when you switch animations or press Stop. Closing the panel or using Resync keeps your edits. This playback option defaults to on. Turn it off under **Quick Sex → Other Tools** to keep your pose across animations. The temporary copy only lasts for the current plugin and character session.
+
 ## Quick Wheel
 
 With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to adjust speed.
@@ -92,4 +104,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.329.zip](source-0.185.329.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.336.zip](source-0.185.336.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
