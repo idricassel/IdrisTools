@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.336.0",
+    "AssemblyVersion": "0.185.350.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Game UI replacements are off by default. Updates keep your saved choices. Enable Combat Dock in Settings → Game HUD to group your bars, or choose Vanilla messages in chat settings for FFXIV fonts and colors. Quick Sex → Alignment adds illustrated surface controls for Animation Syncer Plus alongside Align Nudge, Simple Heels and Slappy. Live Pose restores your body and face on animation change or Stop by default. You can turn this off in Other Tools.",
+    "Changelog": "Quick Sex adds a Slappy shortcut beside Wheel and simplifies Alignment to Slappy and Simple Heels. Switching animations or pressing Stop clears temporary alignment. Live Pose resets the body and keeps facial edits. Dance A/B now stops without playing another emote. Both players need this update for the experimental check that clears a lingering partner dance. Combat Dock adds player effects, a collapsible party list, a hide delay and optional action descriptions. Chat improves Ctrl+C and native context menus.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]

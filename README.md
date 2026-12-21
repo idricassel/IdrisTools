@@ -24,6 +24,8 @@ Use **Fade when idle** to set the delay and opacity. Move and resize the game el
 
 **Combat Dock** groups player and target information above the action bars, with a thin experience bar underneath. It starts off even if you previously styled all those bars separately. To use it, turn on **Glass game HUD** and **Combat Dock**. Click the dots beside the bottom row to choose bars, adjust the size or recenter the dock. Drag the dots to move the group.
 
+Your status effects appear above your bars. Outside duties and PvP, hover over the dock to show it. Use **Hide after** in the dots menu to set the delay from 0 to 10 seconds. The same menu lets you turn on **Action descriptions** and **Party list**. The party list fits four members per column and adds a second column for groups of five to eight. Use the arrow on the left to collapse or expand it.
+
 Under **Settings → HUD & menus → Game menus**, choose **Auto** for the seven menu groups, **Compact** for a single button or **Off** to hide them. Right-click a command to add it to Favorites. Click an open panel's icon on the bar to minimize or restore it, or right-click for quick actions.
 
 ## Arranging windows
@@ -39,12 +41,12 @@ Saved window tabs reopen as separate panels. Tabs within each menu still work as
 Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
 
 - **Vanilla messages** uses FFXIV's font, channel colors and message formatting inside the custom chat. This option starts off and preserves your saved custom colors.
-- Drag across the message text to select it, then press **Ctrl+C** or right-click and choose **Copy selection**.
+- Drag across the message text and press **Ctrl+C**. A short notice confirms whether the text was copied.
 - Under **… → Display**, enable **Shrink after 3s · 5 lines** to show the latest lines over the game with a soft shadow. Move the pointer over the chat to expand it. Press **Enter** to type within the compact view.
 - The chat follows new messages when you return to the game or show the HUD again. Scroll up to read older messages and use the down arrow to return to the latest one.
 - Use **… → Setup** to arrange tabs, choose sounds and enable local English autocorrect for common typos. Press **Ctrl+Z** immediately after a correction to undo it.
 - Type `/` to find commands or `@` to find nearby players and party members. Select with the arrow keys and press **Tab** to complete.
-- Right-click a message to quote it, translate it or pin a tell conversation. The overlay keeps up to 200 messages in memory and can restore them after a plugin reload. It clears the history on logout.
+- Right-click a player name or linked item to open the corresponding game menu when available. The overlay keeps up to 200 messages in memory and can restore them after a plugin reload. It clears the history on logout.
 - Chat translation is off by default. Translating a message sends its text to Google. Enabling automatic translation for a channel or person sends matching new incoming messages to Google. Personal rules take priority over channel rules. Disable all rules under **… → Tools → Auto-translate**.
 - Choose **+ → Write in** to set a language for the conversation. **Preview with Google** sends the draft to Google for translation. Review it and select **Use in draft** to edit it before sending.
 
@@ -72,17 +74,21 @@ If you see the wrong pose and **Refresh** appears, use it to reload your partner
 
 **Dance A/B** alternates between Step Dance and Harvest Dance when switching compatible animations. It is on by default for new installations. Both players need the option enabled in **Quick Sex → Other Tools → Playback tools** and both dances unlocked. Unsupported animations use their original emotes.
 
-During playback, the plugin uses a temporary Penumbra mod. When you press **Stop** while your base dance is active, your character briefly shrugs without a chat message. This gives the game a chance to end the dance for other players before the plugin removes the replacement. If the plugin cannot confirm the exit, try a short emote.
+During playback, the plugin uses a temporary Penumbra mod. **Stop** attempts to end the active dance directly, without playing an exit emote. If the loop stays active, press **Stop** again to retry.
+
+With **Party sync** enabled and both players on 0.185.350.0 or later, each client can report when its own dance has ended. If the same dance is still visible on the other screen, the receiving client tries to clear just that lingering animation. This experimental check applies to a confirmed Dance A/B session and leaves a new animation alone.
 
 ### Alignment and Live Pose
 
 Open **Quick Sex → Alignment** to use the side panel. Start a looping animation near the surface and choose **Table**, **Wall**, **Pole** or **Low table**. Use **Low table** for beds, chairs and sofas. Surface alignment requires Animation Syncer Plus and, outside GPose, Simple Heels. Animation Syncer Plus may also open its own adjustment window.
 
-Use **Align Nudge** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. The manual controls are available independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
+Use **Slappy** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. Switching animations or pressing **Stop** clears temporary alignment. A saved position for the new role is applied when it starts. These manual controls work independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
 
-During Quick Sex playback outside GPose, **Restore pose on switch or Stop** restores your character's previous Live Pose body and face adjustments when you switch animations or press Stop. Closing the panel or using Resync keeps your edits. This playback option defaults to on. Turn it off under **Quick Sex → Other Tools** to keep your pose across animations. The temporary copy only lasts for the current plugin and character session.
+Outside GPose, **Quick Sex → Other Tools → Reset body on Play, switch or Stop** uses Live Pose's body reset when starting or switching animations or pressing **Stop**. Facial and minion edits stay in place. Closing the panel or using **Resync** keeps your edits. This option is on by default.
 
 ## Quick Wheel
+
+Click **Slappy** beside **Wheel** to open the original Slappy & Grabby window or bring it to the front. On narrow panels, look for the hand icon. Right-click **DPS Settings** for quick settings.
 
 With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to adjust speed.
 
@@ -104,4 +110,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.336.zip](source-0.185.336.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.350.zip](source-0.185.350.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
