@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.350.0",
+    "AssemblyVersion": "0.185.353.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Quick Sex adds a Slappy shortcut beside Wheel and simplifies Alignment to Slappy and Simple Heels. Switching animations or pressing Stop clears temporary alignment. Live Pose resets the body and keeps facial edits. Dance A/B now stops without playing another emote. Both players need this update for the experimental check that clears a lingering partner dance. Combat Dock adds player effects, a collapsible party list, a hide delay and optional action descriptions. Chat improves Ctrl+C and native context menus.",
+    "Changelog": "Choose Genie or Scale under Settings → Appearance to preview how windows minimize. The Apps panel and in-game reload notification now show the running version. Combat Dock handles target frame changes when using doors or changing areas. Quick Sex leaves Live Pose edits in place on Play, switch and Stop. Temporary alignment still clears on switch and Stop.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]

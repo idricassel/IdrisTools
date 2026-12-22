@@ -36,6 +36,10 @@ With three docked panels, one spans the top and two sit side by side below it. *
 
 Saved window tabs reopen as separate panels. Tabs within each menu still work as before.
 
+Under **Settings → Appearance**, turn on **Smooth transitions** to preview the two **Minimize effect** options. **Genie** pulls the window into its icon. **Scale** shrinks it evenly. Use the replay button to compare them.
+
+After an in-game reload, check the version in the notification or open **Apps**. When there is enough room, the Apps header shows the running version. Click it to open **Settings → About**.
+
 ## Chat
 
 Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
@@ -84,7 +88,7 @@ Open **Quick Sex → Alignment** to use the side panel. Start a looping animatio
 
 Use **Slappy** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. Switching animations or pressing **Stop** clears temporary alignment. A saved position for the new role is applied when it starts. These manual controls work independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
 
-Outside GPose, **Quick Sex → Other Tools → Reset body on Play, switch or Stop** uses Live Pose's body reset when starting or switching animations or pressing **Stop**. Facial and minion edits stay in place. Closing the panel or using **Resync** keeps your edits. This option is on by default.
+Starting or switching animations and pressing **Stop** now leave Live Pose edits in place. To clear a body pose, open **Live Pose** and use its body reset button. Temporary alignment still clears when you switch or stop.
 
 ## Quick Wheel
 
@@ -110,4 +114,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.350.zip](source-0.185.350.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.353.zip](source-0.185.353.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
