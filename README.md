@@ -28,6 +28,10 @@ Your status effects appear above your bars. Outside duties and PvP, hover over t
 
 Under **Settings → HUD & menus → Game menus**, choose **Auto** for the seven menu groups, **Compact** for a single button or **Off** to hide them. Right-click a command to add it to Favorites. Click an open panel's icon on the bar to minimize or restore it, or right-click for quick actions.
 
+### Game volume
+
+Click the speaker on the HUD bar to adjust or mute individual game audio channels. Right-click the speaker to mute or unmute all game sounds.
+
 ## Arranging windows
 
 Drag a panel title to rearrange it. Drop it in the center of another panel to swap positions. Hold **Shift** while dragging to move the entire group. Drop the group on the bar or use the return arrow to bring it back. You can move a single window by dragging its title directly.
@@ -35,6 +39,8 @@ Drag a panel title to rearrange it. Drop it in the center of another panel to sw
 With three docked panels, one spans the top and two sit side by side below it. **Live Video** always takes the top row when docked. If you also open **Character Customization** and **Quick Sex**, they start on the left and right respectively. You can swap the lower panels until the group changes.
 
 Saved window tabs reopen as separate panels. Tabs within each menu still work as before.
+
+Use **Mission Control** to switch between open panels. **Stage Manager** keeps the active panel in view and puts the others in a side strip. With the layout unlocked, hold or right-click the green window button to position a window or group on the left, in the center or on the right.
 
 Under **Settings → Appearance**, turn on **Smooth transitions** to preview the two **Minimize effect** options. **Genie** pulls the window into its icon. **Scale** shrinks it evenly. Use the replay button to compare them.
 
@@ -90,6 +96,12 @@ Use **Slappy** to fine-tune your position relative to your partner. **Simple Hee
 
 Starting or switching animations and pressing **Stop** now leave Live Pose edits in place. To clear a body pose, open **Live Pose** and use its body reset button. Temporary alignment still clears when you switch or stop.
 
+## Gestures
+
+Enable **Slappy & Grabby** and open **Gestures** in Idri's Tools. Select **Face**, **Signs** or **RP Props** to use Slappy's categories and controls. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+
+With the layout unlocked, drag the purple handle at the bottom to show more rows without changing the text size. Double-click the handle to reset the height. The green button on a detached Gestures window expands it vertically and keeps the same width.
+
 ## Quick Wheel
 
 Click **Slappy** beside **Wheel** to open the original Slappy & Grabby window or bring it to the front. On narrow panels, look for the hand icon. Right-click **DPS Settings** for quick settings.
@@ -114,4 +126,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.353.zip](source-0.185.353.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.360.zip](source-0.185.360.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.

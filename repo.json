@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.353.0",
+    "AssemblyVersion": "0.185.360.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Choose Genie or Scale under Settings → Appearance to preview how windows minimize. The Apps panel and in-game reload notification now show the running version. Combat Dock handles target frame changes when using doors or changing areas. Quick Sex leaves Live Pose edits in place on Play, switch and Stop. Temporary alignment still clears on switch and Stop.",
+    "Changelog": "Gestures brings Slappy & Grabby’s Face, Signs and RP Props menus into the HUD. Drag the bottom handle to show more rows at the same text size. The speaker on the HUD bar opens the game volume mixer. Use Spotlight to find tools and Mission Control to switch between open panels.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
