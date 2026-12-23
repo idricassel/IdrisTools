@@ -96,11 +96,15 @@ Use **Slappy** to fine-tune your position relative to your partner. **Simple Hee
 
 Starting or switching animations and pressing **Stop** now leave Live Pose edits in place. To clear a body pose, open **Live Pose** and use its body reset button. Temporary alignment still clears when you switch or stop.
 
-## Gestures
+## Gestures & Emotes
 
-Enable **Slappy & Grabby** and open **Gestures** in Idri's Tools. Select **Face**, **Signs** or **RP Props** to use Slappy's categories and controls. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+Open **Gestures & Emotes** from the HUD bar. The **Emotes** tab sits below **RP Props** in the sidebar. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
 
-With the layout unlocked, drag the purple handle at the bottom to show more rows without changing the text size. Double-click the handle to reset the height. The green button on a detached Gestures window expands it vertically and keeps the same width.
+In **Emotes**, search by name or command, choose a category or select **Unlocked only**. Click the star beside an emote to save it. **Clear filters** in the banner restores the full list and keeps your favorites. Pressing **Play** clears the current temporary animation.
+
+Enable **Slappy & Grabby** to use **Face**, **Signs** and **RP Props**. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+
+With the layout unlocked, drag the purple handle at the bottom to show more rows without changing the text size. Double-click the handle to reset the height. The green button on a detached window expands it vertically and keeps the same width.
 
 ## Quick Wheel
 
@@ -126,4 +130,4 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 ## Build
 
-Extract [source-0.185.360.zip](source-0.185.360.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.361.zip](source-0.185.361.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
