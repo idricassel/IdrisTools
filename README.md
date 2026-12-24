@@ -36,6 +36,8 @@ Click the speaker on the HUD bar to adjust or mute individual game audio channel
 
 Drag a panel title to rearrange it. Drop it in the center of another panel to swap positions. Hold **Shift** while dragging to move the entire group. Drop the group on the bar or use the return arrow to bring it back. You can move a single window by dragging its title directly.
 
+Opening a third panel keeps the group anchored to the bar. If you moved the group yourself, it stays where you placed it.
+
 With three docked panels, one spans the top and two sit side by side below it. **Live Video** always takes the top row when docked. If you also open **Character Customization** and **Quick Sex**, they start on the left and right respectively. You can swap the lower panels until the group changes.
 
 Saved window tabs reopen as separate panels. Tabs within each menu still work as before.
@@ -80,6 +82,8 @@ Update both players to the same version. Choose **Swap poses**, then press **Pla
 
 If you see the wrong pose and **Refresh** appears, use it to reload your partner on your screen. To start both loops over, choose **Other Tools → Playback tools → Force restart both** and confirm within four seconds.
 
+In **Quick Sex**, animation favorites show their category when the pack provides one. Select **DPS Settings** to open the Slappy & Grabby controls beside the panel. If the installed version cannot display them there, choose **Open in Slappy**.
+
 ### Dance A/B (experimental)
 
 **Dance A/B** alternates between Step Dance and Harvest Dance when switching compatible animations. It is on by default for new installations. Both players need the option enabled in **Quick Sex → Other Tools → Playback tools** and both dances unlocked. Unsupported animations use their original emotes.
@@ -93,6 +97,8 @@ With **Party sync** enabled and both players on 0.185.350.0 or later, each clien
 Open **Quick Sex → Alignment** to use the side panel. Start a looping animation near the surface and choose **Table**, **Wall**, **Pole** or **Low table**. Use **Low table** for beds, chairs and sofas. Surface alignment requires Animation Syncer Plus and, outside GPose, Simple Heels. Animation Syncer Plus may also open its own adjustment window.
 
 Use **Slappy** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. Switching animations or pressing **Stop** clears temporary alignment. A saved position for the new role is applied when it starts. These manual controls work independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
+
+The **Live Pose** panel stays open while Simple Heels reconnects to your character. Controls that need the character model become available again when it loads.
 
 Starting or switching animations and pressing **Stop** now leave Live Pose edits in place. To clear a body pose, open **Live Pose** and use its body reset button. Temporary alignment still clears when you switch or stop.
 
@@ -128,6 +134,10 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 - For a ZIP containing several packages, choose the one to import. For files hosted elsewhere, download them in your browser and choose **Import file**. Supported formats are PMP, PCP, TTMP, TTMP2 and ZIP, up to 4 GiB.
 - Open **Penumbra** to check the import result and enable the mod in your chosen collection. Use **Downloads** to find the saved files.
 
+## Optional glove rings
+
+With a compatible Nocturne mod enabled in Penumbra, Idri’s Tools uses Glamourer to show rings on both hands when you wear gloves. It uses the left ring appearance only when that slot is empty. Your equipped gear stays unchanged. Remove the gloves to return to the regular hand models, or disable **Anillos con guantes** in Nocturne. The ring models are distributed separately.
+
 ## Build
 
-Extract [source-0.185.361.zip](source-0.185.361.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.365.zip](source-0.185.365.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.

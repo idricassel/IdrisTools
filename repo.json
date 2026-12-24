@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.361.0",
+    "AssemblyVersion": "0.185.365.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Gestures & Emotes combines both apps in one window. Select Emotes below RP Props to browse the game library, search by command and use your favorites. The library works without Slappy & Grabby. Drag the bottom handle to show more rows. Saved layouts and pins now open the combined app.",
+    "Changelog": "Opening a third panel keeps the group by the HUD bar. DPS Settings opens beside Quick Sex. Live Pose keeps its controls visible while reconnecting. Animation favorites show their pack categories. Compatible Nocturne setups can display rings with gloves through Glamourer.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]
