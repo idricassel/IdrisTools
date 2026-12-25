@@ -3,7 +3,7 @@
     "Author": "Idri Cassel",
     "Name": "Idri's Tools",
     "InternalName": "IdrisTools",
-    "AssemblyVersion": "0.185.365.0",
+    "AssemblyVersion": "0.185.370.0",
     "Punchline": "Character looks, synced animations and shared video in one customizable HUD.",
     "Description": "Switch outfits and body presets, browse emotes, sync animations with a party member and watch videos together. Arrange your panels and adjust camera and position controls in game.",
     "ApplicableVersion": "any",
@@ -16,7 +16,7 @@
     "RepoUrl": "https://github.com/idricassel/IdrisTools",
     "DownloadLinkInstall": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
     "DownloadLinkUpdate": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/latest.zip",
-    "Changelog": "Opening a third panel keeps the group by the HUD bar. DPS Settings opens beside Quick Sex. Live Pose keeps its controls visible while reconnecting. Animation favorites show their pack categories. Compatible Nocturne setups can display rings with gloves through Glamourer.",
+    "Changelog": "Quick Sex supports Plappy playback, role selection and previews with the existing pack catalog. Turn Partner off for solo playback or select classic playback in Other Tools. Nude now restores your outfit on the second click. Gestures & Emotes adds Together and Fun with embedded Slappy controls and a contextual Change pose button.",
     "IconUrl": "https://raw.githubusercontent.com/idricassel/IdrisTools/main/icon.png"
   }
 ]

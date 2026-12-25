@@ -74,7 +74,15 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 **Ctrl+R** replies to the latest incoming Tell. **Send a Tell** from the game menu opens the matching conversation when the recipient is available. If the game already has a message in progress or the recipient is unclear, the native editor stays available. Drafts are separate for each recipient and kept in memory during the session.
 
-## Paired playback
+## Quick Sex playback
+
+Choose an animation from the Idri’s Tools catalog, including entries inside packs. With **Plappy** installed, you can preview compatible animations and choose roles in the panel. Turn **Partner** off to play just your own role. For paired playback through Plappy, both players need Plappy and a Slappy & Grabby connection.
+
+**Nude** uses the same outfit toggle as **Character Customization**. Press it again to restore your previous clothes.
+
+To return to the previous playback method, stop playback and enable **Other Tools → Use classic playback**. Classic playback is also available when Plappy is absent.
+
+### Classic paired playback
 
 Update both players to the same version. Choose **Swap poses**, then press **Play** to switch roles.
 
@@ -104,11 +112,15 @@ Starting or switching animations and pressing **Stop** now leave Live Pose edits
 
 ## Gestures & Emotes
 
-Open **Gestures & Emotes** from the HUD bar. The **Emotes** tab sits below **RP Props** in the sidebar. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
+Open **Gestures & Emotes** from the HUD bar. Use the sidebar to switch between **Face**, **Signs**, **RP Props**, **Together**, **Fun** and **Emotes**. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
 
 In **Emotes**, search by name or command, choose a category or select **Unlocked only**. Click the star beside an emote to save it. **Clear filters** in the banner restores the full list and keeps your favorites. Pressing **Play** clears the current temporary animation.
 
-Enable **Slappy & Grabby** to use **Face**, **Signs** and **RP Props**. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+Enable **Slappy & Grabby** for the five gesture tabs. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+
+**Together** includes Hands, Carry, Kiss, Hug and Leash. When available, **Change pose** runs `/slappy cpose`. The button names the action Slappy will change. Carry takes priority over Leash, followed by Hands. Only the person doing the carrying can change the carry pose.
+
+**Fun** includes Fight, Phone, Dangle and Balloon. The panel displays compatible Slappy options directly. Phone and Fight keep their in-game controls.
 
 With the layout unlocked, drag the purple handle at the bottom to show more rows without changing the text size. Double-click the handle to reset the height. The green button on a detached window expands it vertically and keeps the same width.
 
@@ -140,4 +152,4 @@ With a compatible Nocturne mod enabled in Penumbra, Idri’s Tools uses Glamoure
 
 ## Build
 
-Extract [source-0.185.365.zip](source-0.185.365.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.370.zip](source-0.185.370.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
