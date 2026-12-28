@@ -50,7 +50,7 @@ After an in-game reload, check the version in the notification or open **Apps**.
 
 ## Chat
 
-Turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
+New installations keep the FFXIV chat window, tabs and buttons. To use the custom chat, turn on **Replace game chat** under **Settings → Game HUD**. To switch back, open **… → Tools → Restore original chat** or turn off **Replace game chat**.
 
 - **Vanilla messages** uses FFXIV's font, channel colors and message formatting inside the custom chat. This option starts off and preserves your saved custom colors.
 - Drag across the message text and press **Ctrl+C**. A short notice confirms whether the text was copied.
@@ -76,7 +76,9 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 ## Quick Sex playback
 
-Choose an animation from the Idri’s Tools catalog, including entries inside packs. With **Plappy** installed, you can preview compatible animations and choose roles in the panel. Turn **Partner** off to play just your own role. For paired playback through Plappy, both players need Plappy and a Slappy & Grabby connection.
+Choose an animation from the Idri’s Tools catalog, including entries inside packs. With **Plappy** installed, you can preview compatible animations and choose roles in the panel. Hover over the preview to enlarge it. The colored dots match each role to its figure. Turn **Partner** off for classic solo playback with a Plappy preview. For paired playback through Plappy, both players need Plappy and a Slappy & Grabby connection.
+
+During Plappy playback, you can choose the next animation and press **Play** to switch. **Stop** uses Plappy's own stop command.
 
 **Nude** uses the same outfit toggle as **Character Customization**. Press it again to restore your previous clothes.
 
@@ -112,15 +114,15 @@ Starting or switching animations and pressing **Stop** now leave Live Pose edits
 
 ## Gestures & Emotes
 
-Open **Gestures & Emotes** from the HUD bar. Use the sidebar to switch between **Face**, **Signs**, **RP Props**, **Together**, **Fun** and **Emotes**. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
+Open **Gestures & Emotes** from the HUD bar. Use the sidebar to switch between **Face**, **Signs**, **RP Props**, **Together**, **Fun**, **Games** and **Emotes**. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
 
 In **Emotes**, search by name or command, choose a category or select **Unlocked only**. Click the star beside an emote to save it. **Clear filters** in the banner restores the full list and keeps your favorites. Pressing **Play** clears the current temporary animation.
 
-Enable **Slappy & Grabby** for the five gesture tabs. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+Enable **Slappy & Grabby** for the six gesture tabs. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
 
 **Together** includes Hands, Carry, Kiss, Hug and Leash. When available, **Change pose** runs `/slappy cpose`. The button names the action Slappy will change. Carry takes priority over Leash, followed by Hands. Only the person doing the carrying can change the carry pose.
 
-**Fun** includes Fight, Phone, Dangle and Balloon. The panel displays compatible Slappy options directly. Phone and Fight keep their in-game controls.
+**Fun** includes Phone, Dangle and Balloon. **Games** opens the games available in your version of Slappy & Grabby, including Fight.
 
 With the layout unlocked, drag the purple handle at the bottom to show more rows without changing the text size. Double-click the handle to reset the height. The green button on a detached window expands it vertically and keeps the same width.
 
@@ -128,7 +130,9 @@ With the layout unlocked, drag the purple handle at the bottom to show more rows
 
 Click **Slappy** beside **Wheel** to open the original Slappy & Grabby window or bring it to the front. On narrow panels, look for the hand icon. Right-click **DPS Settings** for quick settings.
 
-With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to adjust speed.
+With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to change speed in 5% steps. Drag the **Speed** slider for finer adjustments or right-click it to return to 100%.
+
+During Plappy 1.1 playback, the wheel and slider follow Plappy's controls. For shared speed changes, everyone in the session needs a compatible version. Most loops support 25% to 200%. Some one-shot animations can only speed up. When your DPS is active, Plappy uses Slappy's DPS speed and lets you go down to 0%. Hover over the slider to see why a limit applies.
 
 ## Translator
 
@@ -152,4 +156,4 @@ With a compatible Nocturne mod enabled in Penumbra, Idri’s Tools uses Glamoure
 
 ## Build
 
-Extract [source-0.185.370.zip](source-0.185.370.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.382.zip](source-0.185.382.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
