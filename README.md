@@ -10,6 +10,8 @@ A Dalamud plugin for FFXIV. It adds a minimal HUD bar, a custom minimap, a quest
 
 If you already use a local development copy, disable that copy before installing from the repository. Open the menu from the HUD bar or with `/zetrom`. Optional integrations require their corresponding plugins.
 
+To open **Slappy & Grabby** or **Animation Syncer Plus**, type part of the name in the Apps search field or Spotlight. These integrations appear in search results when available. They stay out of the Apps list, pinned tiles and recent suggestions.
+
 ## Game HUD
 
 New installations keep the original FFXIV interface and add a compact plugin bar. Updates keep your saved choices. Game UI replacements stay off when a setting is missing from an older profile.
@@ -77,6 +79,8 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 ## Quick Sex playback
 
 Choose an animation from the Idri’s Tools catalog, including entries inside packs. With **Plappy** installed, you can preview compatible animations and choose roles in the panel. Hover over the preview to enlarge it. The colored dots match each role to its figure. Turn **Partner** off for classic solo playback with a Plappy preview. For paired playback through Plappy, both players need Plappy and a Slappy & Grabby connection.
+
+Select **Plappy** in Quick Sex to open its window beside the panel. Select it again to close it. **Alignment** opens the alignment controls.
 
 During Plappy playback, you can choose the next animation and press **Play** to switch. **Stop** uses Plappy's own stop command.
 
@@ -154,6 +158,12 @@ In **XIV Mod Archive**, browse the site or paste a mod ID or link. Choose **Log 
 
 With a compatible Nocturne mod enabled in Penumbra, Idri’s Tools uses Glamourer to show rings on both hands when you wear gloves. It uses the left ring appearance only when that slot is empty. Your equipped gear stays unchanged. Remove the gloves to return to the regular hand models, or disable **Anillos con guantes** in Nocturne. The ring models are distributed separately.
 
+## Optional body piercings
+
+For a female Miqo'te using a compatible Momokun mod, enable **Body Piercings** in Penumbra. When a top replaces the base torso, Idri’s Tools uses Glamourer to show the jewelry through an empty appearance slot. It checks the right ring, wrist and neck in that order. Returning to the base torso or disabling the option removes the temporary appearance.
+
+The mod uses the right **Gysahl Ring**, **Empyrean Bracelet** and **Empyrean Necklace** models. If every slot is occupied, your chosen accessories take priority. Clothing can still cover the jewelry. The models are distributed separately.
+
 ## Build
 
-Extract [source-0.185.382.zip](source-0.185.382.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.388.zip](source-0.185.388.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
