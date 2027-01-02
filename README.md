@@ -118,11 +118,13 @@ Starting or switching animations and pressing **Stop** now leave Live Pose edits
 
 ## Gestures & Emotes
 
-Open **Gestures & Emotes** from the HUD bar. Use the sidebar to switch between **Face**, **Signs**, **RP Props**, **Together**, **Fun**, **Games** and **Emotes**. On narrow windows, the tabs run across the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
+Open **Gestures & Emotes** from the HUD bar. The sidebar lists **Face**, **Signs**, **RP Props**, **Together**, **Fun**, **Games** and **Emotes**. **Status** appears when supported by Slappy. In smaller windows, navigation moves to the top. If Slappy & Grabby is unavailable, the game’s emote library opens directly.
+
+In **RP Props**, choose a hand, a category and a prop. The list adjusts to the expanded sections. Look below it for the selected prop’s actions and position settings. In a short window, scroll down to reach the controls.
 
 In **Emotes**, search by name or command, choose a category or select **Unlocked only**. Click the star beside an emote to save it. **Clear filters** in the banner restores the full list and keeps your favorites. Pressing **Play** clears the current temporary animation.
 
-Enable **Slappy & Grabby** for the six gesture tabs. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
+Enable **Slappy & Grabby** to use the gesture tabs. For expressions and signs, switch to **Quick picks** to search and star favorites. If the editor is already open in Slappy, select **Show here** to bring it back.
 
 **Together** includes Hands, Carry, Kiss, Hug and Leash. When available, **Change pose** runs `/slappy cpose`. The button names the action Slappy will change. Carry takes priority over Leash, followed by Hands. Only the person doing the carrying can change the carry pose.
 
@@ -166,4 +168,4 @@ The mod uses the right **Gysahl Ring**, **Empyrean Bracelet** and **Empyrean Nec
 
 ## Build
 
-Extract [source-0.185.388.zip](source-0.185.388.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.390.zip](source-0.185.390.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
