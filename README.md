@@ -40,7 +40,7 @@ Drag a panel title to rearrange it. Drop it in the center of another panel to sw
 
 Opening a third panel keeps the group anchored to the bar. If you moved the group yourself, it stays where you placed it.
 
-With three docked panels, one spans the top and two sit side by side below it. **Live Video** always takes the top row when docked. If you also open **Character Customization** and **Quick Sex**, they start on the left and right respectively. You can swap the lower panels until the group changes.
+With three docked panels, one spans the top and two sit side by side below it. **Live Video** always takes the top row when docked. If you also open **Character Customization** and **Plappy**, they start on the left and right respectively. You can swap the lower panels until the group changes.
 
 Saved window tabs reopen as separate panels. Tabs within each menu still work as before.
 
@@ -76,39 +76,23 @@ Open **Tells** to find a conversation by name, world or message. Use the envelop
 
 **Ctrl+R** replies to the latest incoming Tell. **Send a Tell** from the game menu opens the matching conversation when the recipient is available. If the game already has a message in progress or the recipient is unclear, the native editor stays available. Drafts are separate for each recipient and kept in memory during the session.
 
-## Quick Sex playback
+## Plappy playback
 
-Choose an animation from the Idri’s Tools catalog, including entries inside packs. With **Plappy** installed, you can preview compatible animations and choose roles in the panel. Hover over the preview to enlarge it. The colored dots match each role to its figure. Turn **Partner** off for classic solo playback with a Plappy preview. For paired playback through Plappy, both players need Plappy and a Slappy & Grabby connection.
+Install and enable **Plappy** to use the playback panel. Choose an animation from the catalog and hover over the preview to enlarge it. Each role has a colored dot that matches its figure in the preview. Click a row to choose your role.
 
-Select **Plappy** in Quick Sex to open its window beside the panel. Select it again to close it. **Alignment** opens the alignment controls.
+- **Solo** — Leave **Partner** unchecked and press **Play** to run just your selected role. The preview can still show the full scene.
+- **Duo** — Check **Partner** and choose a ready player. Select **Swap poses** to exchange roles. Both players need Plappy and a Slappy & Grabby connection.
+- **Group** — Check **Partner** and select the group size shown for the scene, such as **Group of 6**. Choose a different ready player for each remaining role. **Play** becomes available when the group is complete. Select **Duo** to play only the two highlighted roles.
 
-During Plappy playback, you can choose the next animation and press **Play** to switch. **Stop** uses Plappy's own stop command.
+Open **Change variants** when available to see the other poses. Long lists include a search field. In solo mode, selecting a variant closes the list. With a partner, choose **You** or **Partner**, select a variant and click **Done**.
 
-**Nude** uses the same outfit toggle as **Character Customization**. Press it again to restore your previous clothes.
+Use **DPS**, **Plappy** or **Slappy** to open the corresponding controls beside the panel. Click the same button again to close them. Right-click **DPS** for quick settings. **Move** toggles Plappy’s movement controls.
 
-To return to the previous playback method, stop playback and enable **Other Tools → Use classic playback**. Classic playback is also available when Plappy is absent.
-
-### Classic paired playback
-
-Update both players to the same version. Choose **Swap poses**, then press **Play** to switch roles.
-
-**Party sync** coordinates the start of playback. Use **Resync** to adjust the timing without restarting the loops. For ongoing timing corrections, the following player can enable **Quick Sex → Other Tools → Auto resync**. It is off by default. Switching animations with **Dance A/B** works with this setting off.
-
-If you see the wrong pose and **Refresh** appears, use it to reload your partner on your screen. To start both loops over, choose **Other Tools → Playback tools → Force restart both** and confirm within four seconds.
-
-In **Quick Sex**, animation favorites show their category when the pack provides one. Select **DPS Settings** to open the Slappy & Grabby controls beside the panel. If the installed version cannot display them there, choose **Open in Slappy**.
-
-### Dance A/B (experimental)
-
-**Dance A/B** alternates between Step Dance and Harvest Dance when switching compatible animations. It is on by default for new installations. Both players need the option enabled in **Quick Sex → Other Tools → Playback tools** and both dances unlocked. Unsupported animations use their original emotes.
-
-During playback, the plugin uses a temporary Penumbra mod. **Stop** attempts to end the active dance directly, without playing an exit emote. If the loop stays active, press **Stop** again to retry.
-
-With **Party sync** enabled and both players on 0.185.350.0 or later, each client can report when its own dance has ended. If the same dance is still visible on the other screen, the receiving client tries to clear just that lingering animation. This experimental check applies to a confirmed Dance A/B session and leaves a new animation alone.
+Select another animation and press **Play** to switch. **Stop** uses Plappy’s stop command. **Nude** uses the same outfit toggle as **Character Customization**. Press it again to restore your previous clothes.
 
 ### Alignment and Live Pose
 
-Open **Quick Sex → Alignment** to use the side panel. Start a looping animation near the surface and choose **Table**, **Wall**, **Pole** or **Low table**. Use **Low table** for beds, chairs and sofas. Surface alignment requires Animation Syncer Plus and, outside GPose, Simple Heels. Animation Syncer Plus may also open its own adjustment window.
+Open **Plappy → Alignment** to use the side panel. Start a looping animation near the surface and choose **Table**, **Wall**, **Pole** or **Low table**. Use **Low table** for beds, chairs and sofas. Surface alignment requires Animation Syncer Plus and, outside GPose, Simple Heels. Animation Syncer Plus may also open its own adjustment window.
 
 Use **Slappy** to fine-tune your position relative to your partner. **Simple Heels** moves or rotates your character. Switching animations or pressing **Stop** clears temporary alignment. A saved position for the new role is applied when it starts. These manual controls work independently of Animation Syncer Plus. **Camera & Heels** remains on the main bar.
 
@@ -134,9 +118,7 @@ With the layout unlocked, drag the purple handle at the bottom to show more rows
 
 ## Quick Wheel
 
-Click **Slappy** beside **Wheel** to open the original Slappy & Grabby window or bring it to the front. On narrow panels, look for the hand icon. Right-click **DPS Settings** for quick settings.
-
-With Slappy installed, enable **Wheel** in **Quick Sex**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to change speed in 5% steps. Drag the **Speed** slider for finer adjustments or right-click it to return to 100%.
+With Slappy installed, enable **Wheel** in **Plappy**. Right-click the toggle to set a shortcut. Hold the shortcut and left-click an icon to run its action. You can click several actions before releasing the shortcut. Release to close the wheel, or use **Esc** or right-click to cancel. Scroll while the wheel is open to change speed in 5% steps. Drag the **Speed** slider for finer adjustments or right-click it to return to 100%.
 
 During Plappy 1.1 playback, the wheel and slider follow Plappy's controls. For shared speed changes, everyone in the session needs a compatible version. Most loops support 25% to 200%. Some one-shot animations can only speed up. When your DPS is active, Plappy uses Slappy's DPS speed and lets you go down to 0%. Hover over the slider to see why a limit applies.
 
@@ -168,4 +150,4 @@ The mod uses the right **Gysahl Ring**, **Empyrean Bracelet** and **Empyrean Nec
 
 ## Build
 
-Extract [source-0.185.390.zip](source-0.185.390.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
+Extract [source-0.185.393.zip](source-0.185.393.zip). With the .NET 10 SDK, build `source/IdrisTools.csproj` in Release mode and set `DalamudPath` to the directory containing the matching Dalamud assemblies. The plugin targets Dalamud API 15. The published build uses `-p:DebugType=None -p:DebugSymbols=false`.
